@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DreamHome | Real Estate</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#">Dream<span>Home</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+    <nav id="mainNav">
+      <a href="#properties">Properties</a>
+      <a href="#agents">Agents</a>
+      <a href="#why-us">Why Us</a>
+      <a href="#blog">Blog</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow">FIND A PLACE TO CALL HOME</p>
+        <h1>Find Your Dream Home</h1>
+        <p>Discover beautiful homes and the perfect place for your next chapter.</p>
+      </div>
+    </section>
+
+    <section class="search-wrap" aria-label="Search properties">
+      <form class="search-panel" id="searchForm">
+        <input id="locationInput" type="text" placeholder="Location">
+        <select id="priceFilter" aria-label="Price range">
+          <option value="">Price</option>
+          <option value="under50">Below ₹50 Lakh</option>
+          <option value="50to100">₹50 Lakh – ₹1 Crore</option>
+          <option value="above100">Above ₹1 Crore</option>
+        </select>
+        <select id="bedFilter" aria-label="Bedrooms">
+          <option value="">Bedrooms</option>
+          <option value="2">2+ Bedrooms</option>
+          <option value="3">3+ Bedrooms</option>
+          <option value="4">4+ Bedrooms</option>
+        </select>
+        <select id="typeFilter" aria-label="Property type">
+          <option value="">Type</option>
+          <option value="Apartment">Apartment</option>
+          <option value="Villa">Villa</option>
+          <option value="House">House</option>
+        </select>
+        <button class="primary-btn" type="submit">Search</button>
+      </form>
+      <p class="search-message" id="searchMessage" aria-live="polite"></p>
+    </section>
+
+    <section class="section properties-section" id="properties">
+      <div class="section-heading">
+        <p class="eyebrow">HAND-PICKED FOR YOU</p>
+        <h2>Latest Properties</h2>
+        <p>Explore some of our newest homes and spaces.</p>
+      </div>
+      <div class="property-grid" id="propertyGrid">
+        <article class="property-card" data-location="gurugram" data-price="85" data-beds="3" data-type="Villa">
+          <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85" alt="Modern villa with landscaped garden">
+          <div class="property-info">
+            <div class="card-top"><span class="tag">For Sale</span><span class="price">₹85 Lakh</span></div>
+            <h3>Modern Garden Villa</h3>
+            <p class="location">⌖ Golf Course Road, Gurugram</p>
+            <div class="features"><span>🛏 3 Beds</span><span>🛁 3 Baths</span><span>▱ 1,850 sq.ft.</span></div>
+          </div>
+        </article>
+        <article class="property-card" data-location="faridabad" data-price="62" data-beds="2" data-type="Apartment">
+          <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=85" alt="Bright modern apartment living room">
+          <div class="property-info">
+            <div class="card-top"><span class="tag">For Sale</span><span class="price">₹62 Lakh</span></div>
+            <h3>Elegant City Apartment</h3>
+            <p class="location">⌖ Sector  B, Faridabad</p>
+            <div class="features"><span>🛏 2 Beds</span><span>🛁 2 Baths</span><span>▱ 1,250 sq.ft.</span></div>
+          </div>
+        </article>
+        <article class="property-card" data-location="delhi" data-price="125" data-beds="4" data-type="House">
+          <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=85" alt="Luxury house interior with large windows">
+          <div class="property-info">
+            <div class="card-top"><span class="tag">Featured</span><span class="price">₹1.25 Cr</span></div>
+            <h3>Contemporary Family Home</h3>
+            <p class="location">⌖ South Delhi, New Delhi</p>
+            <div class="features"><span>🛏 4 Beds</span><span>🛁 3 Baths</span><span>▱ 2,400 sq.ft.</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="no-results" id="noResults" hidden>No properties match your search. Try changing the filters.</p>
+    </section>
+
+    <section class="section soft-section" id="agents">
+      <div class="section-heading">
+        <p class="eyebrow">PEOPLE YOU CAN TRUST</p>
+        <h2>Featured Agents</h2>
+        <p>Our experienced team is ready to help you find the right property.</p>
+      </div>
+      <div class="agent-grid">
+        <article class="agent-card"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=85" alt="Portrait of real estate agent"><h3>John Carter</h3><p class="agent-role">Senior Agent</p><p>10+ years of experience in luxury property sales.</p></article>
+        <article class="agent-card"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=300&q=85" alt="Portrait of real estate agent"><h3>Emily Stone</h3><p class="agent-role">Property Advisor</p><p>Expert in family homes and apartment living.</p></article>
+        <article class="agent-card"><img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=300&q=85" alt="Portrait of real estate agent"><h3>Michael Lee</h3><p class="agent-role">Commercial Expert</p><p>Specialist in commercial and investment properties.</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="why-us">
+      <div class="section-heading">
+        <p class="eyebrow">THE DREAMHOME DIFFERENCE</p>
+        <h2>Why Choose Us</h2>
+      </div>
+      <div class="benefit-grid">
+        <article class="benefit-card"><div class="benefit-icon">🏆</div><h3>Trusted Experts</h3><p>Our agents are experienced and focused on your needs.</p></article>
+        <article class="benefit-card"><div class="benefit-icon">◷</div><h3>24/7 Support</h3><p>We are always available to assist with your questions.</p></article>
+        <article class="benefit-card"><div class="benefit-icon">⌕</div><h3>Wide Selection</h3><p>Find properties that match your lifestyle and budget.</p></article>
+        <article class="benefit-card"><div class="benefit-icon">🤝</div><h3>Best Deals</h3><p>Get great value and guidance throughout the process.</p></article>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div><strong>1,200+</strong><span>Properties Sold</span></div>
+      <div><strong>350</strong><span>Happy Clients</span></div>
+      <div><strong>15</strong><span>Years Experience</span></div>
+      <div><strong>30</strong><span>Expert Agents</span></div>
+    </section>
+
+    <section class="section blog-section" id="blog">
+      <div class="section-heading">
+        <p class="eyebrow">TIPS & INSPIRATION</p>
+        <h2>Latest Blog Posts</h2>
+      </div>
+      <div class="blog-grid">
+        <article class="blog-card"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=85" alt="Beautiful living room"><div><span>HOME BUYING</span><h3>5 Things to Check Before Buying a Home</h3><p>A simple checklist to help you make a confident decision.</p></div></article>
+        <article class="blog-card"><img src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=800&q=85" alt="Modern home exterior"><div><span>PROPERTY TIPS</span><h3>How to Choose the Right Neighbourhood</h3><p>Think about lifestyle, commute, amenities and future value.</p></div></article>
+        <article class="blog-card"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=800&q=85" alt="Minimal modern interior"><div><span>INTERIOR IDEAS</span><h3>Small Changes That Refresh Your Space</h3><p>Easy ideas to make your home feel welcoming and bright.</p></div></article>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <a class="logo footer-logo" href="#">Dream<span>Home</span></a>
+    <p>Helping you find a place you'll love to call home.</p>
+    <p>Contact: hello@dreamhome.example | +91 98765 43210</p>
+    <small>© 2026 DreamHome Real Estate. Student Capstone Project.</small>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
